@@ -1,0 +1,51 @@
+build/streaming-tb3/bench: OK
+build_id=35d82c51507c154e4f029a36e78ba9d1ba50c6a6d4ad44ee6235690856dd24c3
+N=1536 T=16 maxerr=3.331e-16 limit=1.137e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=1536 T=16 maxerr=4.441e-16 limit=1.137e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=1536 T=17 maxerr=3.331e-16 limit=1.208e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=1536 T=17 maxerr=3.331e-16 limit=1.208e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=1538 T=40 maxerr=4.441e-16 limit=2.842e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=1538 T=40 maxerr=4.441e-16 limit=2.842e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=1600 T=33 maxerr=4.441e-16 limit=2.345e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=1600 T=33 maxerr=4.441e-16 limit=2.345e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=2048 T=64 maxerr=4.441e-16 limit=4.547e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=2048 T=64 maxerr=4.441e-16 limit=4.547e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=2250 T=23 maxerr=3.331e-16 limit=1.634e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=2250 T=23 maxerr=4.441e-16 limit=1.634e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=2274 T=24 maxerr=3.331e-16 limit=1.705e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=2274 T=24 maxerr=4.441e-16 limit=1.705e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=2280 T=100 maxerr=4.441e-16 limit=7.105e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=2280 T=100 maxerr=4.441e-16 limit=7.105e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=3026 T=18 maxerr=4.441e-16 limit=1.279e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=3026 T=18 maxerr=4.441e-16 limit=1.279e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=3000 T=31 maxerr=4.441e-16 limit=2.203e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=3000 T=31 maxerr=4.441e-16 limit=2.203e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=3010 T=48 maxerr=4.441e-16 limit=3.411e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=3010 T=48 maxerr=4.441e-16 limit=3.411e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=4096 T=200 maxerr=4.441e-16 limit=1.421e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=4096 T=200 maxerr=4.441e-16 limit=1.421e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=5000 T=57 maxerr=4.441e-16 limit=4.050e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=5000 T=57 maxerr=4.441e-16 limit=4.050e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=6144 T=16 maxerr=4.441e-16 limit=1.137e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=6144 T=16 maxerr=4.441e-16 limit=1.137e-13 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=8192 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=8192 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+N=1536 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+N=1536 T=1000 maxerr=1.332e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+EXTRA_CHECKS rc=0

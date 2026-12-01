@@ -1,0 +1,55 @@
+== minimal pair-barrier test
+== nb2 T=16 (K=8 only)
+      4 =========     at void <unnamed>::pass_kernel<(int)8, (int)2, (int)384>(const double *, double *, int, int, int, int, unsigned long long *)+0x54e0
+     96 =========     at void <unnamed>::pass_kernel<(int)8, (int)2, (int)384>(const double *, double *, int, int, int, int, unsigned long long *)+0x55e0
+      1 ========= ERROR SUMMARY: 604 errors were not printed. Use --print-limit option to adjust the number of printed errors
+      1 ========= ERROR SUMMARY: 704 errors
+== baseline T=17
+      1 ========= ERROR SUMMARY: 0 errors
+/usr/bin/bash: /tmp/claude-408544/-scratch-zt1-project-bhatele-lab-shared-KernelGen/a2858fe4-2163-4ac5-b3c9-edd077cd8156/scratchpad/nbtest/nb: No such file or directory
+========= COMPUTE-SANITIZER
+========= Target application doesn't exist or is not a valid executable
+no error
+========= COMPUTE-SANITIZER
+========= Barrier error detected. Divergent thread(s) in block.
+=========     at k(int, int *)+0x2a0
+=========     by thread (160,0,0) in block (0,0,0)
+=========     Saved host backtrace up to driver entry point at kernel launch time
+=========         Host Frame: main [0x89d9] in nb
+========= 
+========= Barrier error detected. Divergent thread(s) in block.
+=========     at k(int, int *)+0x2a0
+=========     by thread (161,0,0) in block (0,0,0)
+=========     Saved host backtrace up to driver entry point at kernel launch time
+=========         Host Frame: main [0x89d9] in nb
+
+===== reproducer source (~/kb_diag/nb.cu, built: nvcc -O3 -std=c++17 -arch=sm_80) =====
+// Minimal pair-wise named barrier pattern (same as NBSYNC=2) for synccheck behaviour.
+#include <cstdio>
+__global__ void k(int iters, int* out) {
+  __shared__ int buf[2][384];
+  int t = threadIdx.x, wid = t >> 5, NW = blockDim.x / 32;
+  int acc = 0;
+  buf[0][t] = t; __syncthreads();
+  for (int it = 0; it < iters; ++it) {
+    int cur = it & 1;
+    int l = t > 0 ? buf[cur][t - 1] : 0, r = t < blockDim.x - 1 ? buf[cur][t + 1] : 0;
+    acc += l + r;
+    buf[cur ^ 1][t] = acc & 1023;
+    bool hasLeft = wid > 0, hasRight = wid < NW - 1;
+    if (wid & 1) {
+      if (hasLeft) asm volatile("bar.sync %0, 64;" ::"r"(wid) : "memory");
+      if (hasRight) asm volatile("bar.sync %0, 64;" ::"r"(wid + 1) : "memory");
+    } else {
+      if (hasRight) asm volatile("bar.sync %0, 64;" ::"r"(wid + 1) : "memory");
+      if (hasLeft) asm volatile("bar.sync %0, 64;" ::"r"(wid) : "memory");
+    }
+  }
+  out[blockIdx.x * blockDim.x + t] = acc;
+}
+int main() {
+  int* d; cudaMalloc(&d, 384 * 4 * sizeof(int));
+  k<<<4, 384>>>(100, d);
+  printf("%s\n", cudaGetErrorString(cudaDeviceSynchronize()));
+}
+===== the first '== minimal pair-barrier test' block above printed nothing because the binary was in node-local /tmp; rerun from $HOME below it: 'No error' from the CUDA runtime, synccheck 'Divergent thread(s)' =====

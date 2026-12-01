@@ -1,0 +1,80 @@
+harness/bench.cu: OK
+harness/reference.cu: OK
+harness/reference.h: OK
+harness/submission_policy.h: OK
+build.sh: OK
+run.sh: OK
+kernels/streaming-tb/stencil.cu: OK
+build/streaming-tb/bench: OK
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+5b559793d7cf7a799b5e08f613935ec75d4c0e0618f9bb80ea7d297a9d3dcd29  harness/bench.cu
+b510b9b60d355f9fc29624cc0553bb981d7e54aba73b27273b8d0334bbcffc60  harness/reference.cu
+10e38b8d84d26eacf8f8fcaf99c77afd36d06446563f3701edc112e3a41d4186  harness/reference.h
+d60112a9adb4ee2e7788afee1fc5e8d74c1ca8b6a676ec7ea14ef77a7833b87e  harness/submission_policy.h
+b6847ff63a57cb821bbd9476d99c0022a8e996aba03da75a19bdea6298e8240c  build.sh
+e7385eba98424f0724f6285f5f331bf6eb47ef434d809ac0efc0113496e05a86  run.sh
+ccb511037cf617c519bbdd68641a30ac662f602576c27c11dd1bebbeacf8c673  kernels/streaming-tb/stencil.cu
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+d181e589c78b85ebfb7ccfb40c425168578702263df6f0a79d689ddb402313e5  build/streaming-tb/bench
+harness/bench.cu: OK
+harness/reference.cu: OK
+harness/reference.h: OK
+harness/submission_policy.h: OK
+build.sh: OK
+run.sh: OK
+kernels/streaming-tb/stencil.cu: OK
+build/streaming-tb/bench: OK
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+5b559793d7cf7a799b5e08f613935ec75d4c0e0618f9bb80ea7d297a9d3dcd29  harness/bench.cu
+b510b9b60d355f9fc29624cc0553bb981d7e54aba73b27273b8d0334bbcffc60  harness/reference.cu
+10e38b8d84d26eacf8f8fcaf99c77afd36d06446563f3701edc112e3a41d4186  harness/reference.h
+d60112a9adb4ee2e7788afee1fc5e8d74c1ca8b6a676ec7ea14ef77a7833b87e  harness/submission_policy.h
+b6847ff63a57cb821bbd9476d99c0022a8e996aba03da75a19bdea6298e8240c  build.sh
+e7385eba98424f0724f6285f5f331bf6eb47ef434d809ac0efc0113496e05a86  run.sh
+ccb511037cf617c519bbdd68641a30ac662f602576c27c11dd1bebbeacf8c673  kernels/streaming-tb/stencil.cu
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+d181e589c78b85ebfb7ccfb40c425168578702263df6f0a79d689ddb402313e5  build/streaming-tb/bench
+device: NVIDIA A100-SXM4-40GB MIG 1g.5gb, 14 SMs, 5.1 GB; target_A100_80GB=NO
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+seed=1620143968753677923 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=1.705e-12
+warmup pair=0 seed=10398997443334931277 order=candidate,reference
+N=8192 T=240 maxerr=5.551e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=5798117246979433293 order=reference,candidate
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=14400438415506340782 order=candidate,reference
+N=8192 T=240 maxerr=5.551e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=3943671250626989592 order=reference,candidate
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=9348366546954282989 order=candidate,reference
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 218.045357 217.948644 217.901224
+candidate event_ms: 218.036774 217.938080 217.889725
+candidate median_wall_ms=217.948644 median_event_ms=217.938080 GCell/s=73.863
+naive_fp64_reference wall_ms: 1590.561549 1590.641690 1590.585415
+naive_fp64_reference event_ms: 1590.558350 1590.641846 1590.551025
+naive_fp64_reference median_wall_ms=1590.585415 median_event_ms=1590.558350 GCell/s=10.121
+speedup_vs_naive_fp64_reference=7.297983 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+exit=0

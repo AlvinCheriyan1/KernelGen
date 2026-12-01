@@ -1,0 +1,13 @@
+name, memory.total [MiB]
+NVIDIA A100-SXM4-40GB, 40960 MiB
+==PROF== Connected to process 598559 (/scratch/zt1/project/bhatele-lab/shared/KernelGen/problems/stencil2d-box9-fp64/build/streaming-tb/bench)
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+seed=13775769808169982300 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=1.137e-13
+
+==ERROR== An error was reported by the driver:
+==ERROR== Profiling failed because a driver resource was unavailable. Ensure that no other tool (like DCGM) is concurrently collecting profiling data. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#faq for more details.
+==ERROR== Failed to profile "pass_kernel" in process 598559
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (9).

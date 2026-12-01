@@ -1,0 +1,23 @@
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb3
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+?? kernels/streaming-tb3/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+5b559793d7cf7a799b5e08f613935ec75d4c0e0618f9bb80ea7d297a9d3dcd29  harness/bench.cu
+b510b9b60d355f9fc29624cc0553bb981d7e54aba73b27273b8d0334bbcffc60  harness/reference.cu
+10e38b8d84d26eacf8f8fcaf99c77afd36d06446563f3701edc112e3a41d4186  harness/reference.h
+d60112a9adb4ee2e7788afee1fc5e8d74c1ca8b6a676ec7ea14ef77a7833b87e  harness/submission_policy.h
+b6847ff63a57cb821bbd9476d99c0022a8e996aba03da75a19bdea6298e8240c  build.sh
+e7385eba98424f0724f6285f5f331bf6eb47ef434d809ac0efc0113496e05a86  run.sh
+a151fecfdb6f8fc78453c16aa5a22652b6cc3be11ba20b2d61c298b7a2b7fde1  kernels/streaming-tb3/stencil.cu
+build_id=21529158f2c38addbafe59554c830ce994381c688c6812a212ca8c84a7dd61e9
+c870db44dc13dc74a966f4f038dcfd634a093841bfc77fa2c711db621ed65fa2  build/streaming-tb3/bench

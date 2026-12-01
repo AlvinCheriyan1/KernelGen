@@ -1,8 +1,10 @@
 # 9-point fp64 stencil on A100 — notes
 
-> Historical optimization notes. The recorded results use the original evaluator;
-> the hardened paired-input, synchronized-wall-time protocol has not yet been run
-> on the GPU. Preserve these observations separately from new rerun measurements.
+> Historical optimization notes. The recorded results use the original evaluator.
+> **Hardened-evaluator rerun (2026-11-30, unchanged source):** all 1,295 checks PASS,
+> median synchronized wall time 479.271 ms = 559.96 GCell/s, 6.959x the naive fp64
+> reference, on an A100-SXM4-40GB (exploratory; the 80GB official run is pending).
+> Raw output and build records: `results/hardened/`. Follow-up work: `../streaming-tb2/`.
 
 Start time: **Wed Nov 25 23:33:22 EST 2026** (from `date` at the start of the work).
 

@@ -1,0 +1,15 @@
+srun: job 24363791 queued and waiting for resources
+srun: job 24363791 has been allocated resources
+==PROF== Connected to process 71459 (/scratch/zt1/project/bhatele-lab/shared/KernelGen/problems/stencil2d-box9-fp64/build/streaming-tb/bench)
+device: NVIDIA A100-SXM4-40GB MIG 1g.5gb, 14 SMs, 5.1 GB; target_A100_80GB=NO
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+seed=14020780374971629268 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=1.137e-13
+
+==ERROR== An error was reported by the driver:
+==ERROR== Profiling failed because a driver resource was unavailable. Ensure that no other tool (like DCGM) is concurrently collecting profiling data. See https://docs.nvidia.com/nsight-compute/ProfilingGuide/index.html#faq for more details.
+==ERROR== Failed to profile "pass_kernel" in process 71459
+==PROF== Trying to shutdown target application
+==ERROR== The application returned an error code (9).
+srun: error: gpu-b11-6: task 0: Exited with exit code 9
+exit=9

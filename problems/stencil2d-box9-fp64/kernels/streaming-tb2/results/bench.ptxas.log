@@ -1,0 +1,52 @@
+kernels/streaming-tb2/stencil.cu(69): warning #177-D: function "<unnamed>::cp_async16" was declared but never referenced
+  __attribute__((device)) __inline__ __attribute__((always_inline)) void cp_async16(double* sdst, const double* gsrc) {
+                                                                         ^
+
+Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi8ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi8ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 168 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 280.793 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi7ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi7ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 152 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 254.516 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi6ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi6ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 154 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 237.913 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi5ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi5ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 140 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 226.622 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi4ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi4ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 124 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 216.076 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi3ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi3ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 112 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 201.624 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi2ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi2ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 99 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 188.664 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi1ELi2ELi384EEEvPKdPdiiiiPy' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c575429011pass_kernelILi1ELi2ELi384EEEvPKdPdiiiiPy
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 89 registers, used 16 barriers, 32 bytes smem, 392 bytes cmem[0]
+ptxas info    : Compile time = 173.703 ms
+ptxas info    : Compiling entry function '_ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c57542908init_ctlEPyxi' for 'sm_80'
+ptxas info    : Function properties for _ZN43_GLOBAL__N__e54c5a91_10_stencil_cu_c57542908init_ctlEPyxi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, used 0 barriers, 372 bytes cmem[0]
+ptxas info    : Compile time = 7.588 ms

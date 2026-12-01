@@ -71,6 +71,14 @@ the hardened protocol. Cross-project numbers are context, not controlled speedup
 |---|---|---|---|
 | [streaming-tb](kernels/streaming-tb/) | Streaming temporal blocking, 8 steps per pass, row-sum reuse (6.5 fp64 ops/cell) | 486.5 ms, **551.7 GCell/s** | [NOTES](kernels/streaming-tb/NOTES.md), [REPORT](kernels/streaming-tb/REPORT.md) |
 
+Hardened-evaluator results (synchronized wall time, fresh paired inputs). All runs were on an
+**A100-SXM4-40GB, so they are exploratory; the official A100 80GB result is still pending**:
+
+| Kernel | Change | Full A100 40GB median (N=16384, T=1000) | Notes |
+|---|---|---|---|
+| [streaming-tb](kernels/streaming-tb/) | unchanged | 479.27 ms, 559.96 GCell/s, 6.96x naive fp64 | `kernels/streaming-tb/results/hardened/` |
+| [streaming-tb2](kernels/streaming-tb2/) | + neighbour-pair named barriers, MINSTEAL=16 | 479.27 ms, 559.96 GCell/s, 6.96x naive fp64 (separate allocation); 1.2–1.5% faster than streaming-tb in paired same-allocation runs | [NOTES](kernels/streaming-tb2/NOTES.md) |
+
 These are other published kernels, measured on the same GPU model (A100-SXM4-40GB) by the lab's
 HpcKernelBench, for the same stencil shape (box2d1r, 16384², T=1000):
 

@@ -1,0 +1,310 @@
+name, memory.total [MiB], clocks.max.sm [MHz], driver_version
+NVIDIA A100-SXM4-40GB, 40960 MiB, 1410 MHz, 595.71.05
+=== streaming-tb2 bench_ms16 Tue Dec  1 00:46:03 EST 2026 ===
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+?? kernels/streaming-tb3/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DMINSTEAL=16
+build_id=4ad34fbafc1215592b647f0d87493440d691dad11d4d742b094c63ba3ed06209
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+?? kernels/streaming-tb3/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DMINSTEAL=16
+build_id=4ad34fbafc1215592b647f0d87493440d691dad11d4d742b094c63ba3ed06209
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=4ad34fbafc1215592b647f0d87493440d691dad11d4d742b094c63ba3ed06209
+seed=16648795505174335135 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=7.105e-12
+warmup pair=0 seed=3103651140801386376 order=reference,candidate
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=17489046768014932030 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=5429970612429344165 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=17826097055888652543 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=15497765211471299176 order=reference,candidate
+N=16384 T=1000 maxerr=2.665e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=5 seed=11001524969527648643 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=6 seed=11011310746922725182 order=reference,candidate
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=7 seed=6193193412085479886 order=candidate,reference
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=8 seed=5986110399224330987 order=reference,candidate
+N=16384 T=1000 maxerr=2.442e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 485.027408 497.959586 483.307900 482.333469 486.220190 490.769384 485.268282
+candidate event_ms: 485.014069 497.947968 483.296082 482.292236 486.207520 490.729492 485.256165
+candidate median_wall_ms=485.268282 median_event_ms=485.256165 GCell/s=553.034
+naive_fp64_reference wall_ms: 3336.228128 3335.420422 3337.389872 3335.524649 3336.182331 3335.353675 3336.325571
+naive_fp64_reference event_ms: 3336.190430 3335.385010 3337.382324 3335.517090 3336.171875 3335.342041 3336.302246
+naive_fp64_reference median_wall_ms=3336.182331 median_event_ms=3336.171875 GCell/s=80.442
+speedup_vs_naive_fp64_reference=6.874924 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+=== exit=0 ===
+=== streaming-tb2 bench_k10b256 Tue Dec  1 00:47:11 EST 2026 ===
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DKMAX=10 -DBX=256 -DMINSTEAL=16
+build_id=3456fa3105e00762c4a735b19b627d8f863967e3626be0453108bbbfd8de9dbd
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DKMAX=10 -DBX=256 -DMINSTEAL=16
+build_id=3456fa3105e00762c4a735b19b627d8f863967e3626be0453108bbbfd8de9dbd
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=3456fa3105e00762c4a735b19b627d8f863967e3626be0453108bbbfd8de9dbd
+seed=6845415135769669066 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=7.105e-12
+warmup pair=0 seed=4242666550556881587 order=candidate,reference
+N=16384 T=1000 maxerr=2.442e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=15699821518778201102 order=reference,candidate
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=2026185743160792776 order=candidate,reference
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=11456412503916834102 order=reference,candidate
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=13444945352867433356 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=5 seed=10866365394621266405 order=reference,candidate
+N=16384 T=1000 maxerr=1.887e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=6 seed=8160053829491984504 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=7 seed=3765513885601087478 order=reference,candidate
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=8 seed=9605198749970225677 order=candidate,reference
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 561.133575 526.437868 543.517550 526.418271 532.755742 526.132221 555.225725
+candidate event_ms: 561.120178 526.422424 543.503235 526.402649 532.741821 526.115540 555.211670
+candidate median_wall_ms=532.755742 median_event_ms=532.741821 GCell/s=503.739
+naive_fp64_reference wall_ms: 3335.927900 3338.556747 3335.964530 3335.899737 3335.949803 3337.789777 3336.043949
+naive_fp64_reference event_ms: 3335.908447 3338.505371 3335.951172 3335.885010 3335.935059 3337.774902 3336.029785
+naive_fp64_reference median_wall_ms=3335.964530 median_event_ms=3335.951172 GCell/s=80.447
+speedup_vs_naive_fp64_reference=6.261715 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+=== exit=0 ===
+=== streaming-tb2 bench_k12b256 Tue Dec  1 00:48:23 EST 2026 ===
+build/streaming-tb2/bench_k12b256 not built: ./build.sh streaming-tb2
+=== exit=1 ===
+=== streaming-tb2 bench_nb2_ms16 Tue Dec  1 00:48:23 EST 2026 ===
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DNBSYNC=2 -DMINSTEAL=16
+build_id=0006953fd7f5da3686e4e54c58e906abc973bc20ad9aee8057ce660b964876e2
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DNBSYNC=2 -DMINSTEAL=16
+build_id=0006953fd7f5da3686e4e54c58e906abc973bc20ad9aee8057ce660b964876e2
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=0006953fd7f5da3686e4e54c58e906abc973bc20ad9aee8057ce660b964876e2
+seed=15863346510142384070 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=7.105e-12
+warmup pair=0 seed=6922557691085081525 order=candidate,reference
+N=16384 T=1000 maxerr=2.554e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=1143191460548944233 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=3602614959159859552 order=candidate,reference
+N=16384 T=1000 maxerr=2.442e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=5082053632291686754 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=14926969082380342134 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=5 seed=8232695655048184799 order=reference,candidate
+N=16384 T=1000 maxerr=2.665e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=6 seed=6228302468667597907 order=candidate,reference
+N=16384 T=1000 maxerr=2.665e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=7 seed=7964906790488280773 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=8 seed=3568213667220915485 order=candidate,reference
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 482.929715 479.333733 500.320845 479.426719 489.584475 479.887208 493.440940
+candidate event_ms: 482.889526 479.318909 500.304535 479.411377 489.570648 479.871582 493.426697
+candidate median_wall_ms=482.929715 median_event_ms=482.889526 GCell/s=555.712
+naive_fp64_reference wall_ms: 3336.068285 3338.403877 3336.007090 3336.332755 3336.078786 3337.365636 3335.928412
+naive_fp64_reference event_ms: 3336.055664 3338.353516 3335.992920 3336.317139 3336.038574 3337.348877 3335.915039
+naive_fp64_reference median_wall_ms=3336.078786 median_event_ms=3336.055664 GCell/s=80.445
+speedup_vs_naive_fp64_reference=6.908001 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+=== exit=0 ===
+=== streaming-tb bench Tue Dec  1 00:49:41 EST 2026 ===
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=db38254562953dee7624576f018589792b49e265636ece9b970b136884ea9c20
+seed=5108158586928040040 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=7.105e-12
+warmup pair=0 seed=13750542383961542467 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=7190403250064772227 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=15514179798931087689 order=reference,candidate
+N=16384 T=1000 maxerr=1.998e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=8151730770143547218 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=7805147942678977275 order=reference,candidate
+N=16384 T=1000 maxerr=2.109e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=5 seed=7213154673991714191 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=6 seed=761554510449613526 order=reference,candidate
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=7 seed=5218562810502676697 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=8 seed=1615732931393431916 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 487.105513 501.805240 485.607083 484.666436 486.632319 512.592145 485.531810
+candidate event_ms: 487.089661 501.793915 485.592987 484.625732 486.617157 512.547607 485.518524
+candidate median_wall_ms=486.632319 median_event_ms=486.617157 GCell/s=551.484
+naive_fp64_reference wall_ms: 3336.758119 3335.458885 3337.455446 3335.353806 3335.728484 3335.326124 3337.754902
+naive_fp64_reference event_ms: 3336.713379 3335.411133 3337.439697 3335.338135 3335.712158 3335.309082 3337.738525
+naive_fp64_reference median_wall_ms=3335.728484 median_event_ms=3335.712158 GCell/s=80.453
+speedup_vs_naive_fp64_reference=6.854720 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+=== exit=0 ===
+=== streaming-tb3 bench Tue Dec  1 00:50:49 EST 2026 ===
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb3
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+?? kernels/streaming-tb3/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+build_id=21529158f2c38addbafe59554c830ce994381c688c6812a212ca8c84a7dd61e9
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb3
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb/results/hardened/
+?? kernels/streaming-tb2/
+?? kernels/streaming-tb3/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: ''
+build_id=21529158f2c38addbafe59554c830ce994381c688c6812a212ca8c84a7dd61e9
+device: NVIDIA A100-SXM4-40GB, 108 SMs, 42.4 GB; target_A100_80GB=NO
+build_id=21529158f2c38addbafe59554c830ce994381c688c6812a212ca8c84a7dd61e9
+seed=1890483554998369779 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=7.105e-12
+warmup pair=0 seed=9735732653346470122 order=candidate,reference
+N=16384 T=1000 maxerr=2.442e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=17110346189987663977 order=reference,candidate
+N=16384 T=1000 maxerr=2.665e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=14727592895632952689 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=2190158385241972710 order=reference,candidate
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=16308642728896063584 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=5 seed=4725549147174944842 order=reference,candidate
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=6 seed=4751743550822206604 order=candidate,reference
+N=16384 T=1000 maxerr=2.220e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=7 seed=7520599493956158375 order=reference,candidate
+N=16384 T=1000 maxerr=2.442e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=8 seed=5518888392448217281 order=candidate,reference
+N=16384 T=1000 maxerr=2.331e-15 limit=7.105e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 513.725696 509.562503 535.505295 509.790012 531.100375 509.948451 518.160663
+candidate event_ms: 513.712524 509.546722 535.488892 509.775970 531.085144 509.933502 518.145447
+candidate median_wall_ms=513.725696 median_event_ms=513.712524 GCell/s=522.399
+naive_fp64_reference wall_ms: 3335.938029 3337.867274 3335.977194 3335.940815 3335.970171 3336.925475 3335.876113
+naive_fp64_reference event_ms: 3335.883789 3337.821777 3335.958984 3335.923828 3335.952637 3336.906738 3335.859619
+naive_fp64_reference median_wall_ms=3335.970171 median_event_ms=3335.952637 GCell/s=80.447
+speedup_vs_naive_fp64_reference=6.493680 (ratio of wall-time medians)
+OVERALL: PARTIAL (selected checks and any timed outputs passed)
+OFFICIAL_RESULT: NO (exploratory run)
+=== exit=0 ===

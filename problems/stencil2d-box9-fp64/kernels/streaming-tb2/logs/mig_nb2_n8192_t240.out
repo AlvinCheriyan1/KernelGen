@@ -1,0 +1,87 @@
+harness/bench.cu: OK
+harness/reference.cu: OK
+harness/reference.h: OK
+harness/submission_policy.h: OK
+build.sh: OK
+run.sh: OK
+kernels/streaming-tb2/stencil.cu: OK
+build/streaming-tb2/bench_nb2: OK
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DNBSYNC=2
+5b559793d7cf7a799b5e08f613935ec75d4c0e0618f9bb80ea7d297a9d3dcd29  harness/bench.cu
+b510b9b60d355f9fc29624cc0553bb981d7e54aba73b27273b8d0334bbcffc60  harness/reference.cu
+10e38b8d84d26eacf8f8fcaf99c77afd36d06446563f3701edc112e3a41d4186  harness/reference.h
+d60112a9adb4ee2e7788afee1fc5e8d74c1ca8b6a676ec7ea14ef77a7833b87e  harness/submission_policy.h
+b6847ff63a57cb821bbd9476d99c0022a8e996aba03da75a19bdea6298e8240c  build.sh
+e7385eba98424f0724f6285f5f331bf6eb47ef434d809ac0efc0113496e05a86  run.sh
+cfe2f0b72aa96540ffb3b568083245d6283d2b81e4892094245d6fe2e89fa5e8  kernels/streaming-tb2/stencil.cu
+build_id=4c4cd255668130b0d81fc02605664eb4aea6db83c78dc696c327acffb5e38ce8
+9353958c258d111e1ef3532ef2c4f4fe03de66b237c28a0926af29d3600046bf  build/streaming-tb2/bench_nb2
+harness/bench.cu: OK
+harness/reference.cu: OK
+harness/reference.h: OK
+harness/submission_policy.h: OK
+build.sh: OK
+run.sh: OK
+kernels/streaming-tb2/stencil.cu: OK
+build/streaming-tb2/bench_nb2: OK
+benchmark_policy=fresh-paired-inputs-v1
+kernel=streaming-tb2
+git_revision=98c0ae56ac41dd63ffe80bd29ca0ee08ab3cd2fb
+git_status:
+?? kernels/streaming-tb2/
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+common_flags: -O3 -arch=sm_80 -std=c++17 -Iharness
+candidate_only_flags: -DNBSYNC=2
+5b559793d7cf7a799b5e08f613935ec75d4c0e0618f9bb80ea7d297a9d3dcd29  harness/bench.cu
+b510b9b60d355f9fc29624cc0553bb981d7e54aba73b27273b8d0334bbcffc60  harness/reference.cu
+10e38b8d84d26eacf8f8fcaf99c77afd36d06446563f3701edc112e3a41d4186  harness/reference.h
+d60112a9adb4ee2e7788afee1fc5e8d74c1ca8b6a676ec7ea14ef77a7833b87e  harness/submission_policy.h
+b6847ff63a57cb821bbd9476d99c0022a8e996aba03da75a19bdea6298e8240c  build.sh
+e7385eba98424f0724f6285f5f331bf6eb47ef434d809ac0efc0113496e05a86  run.sh
+cfe2f0b72aa96540ffb3b568083245d6283d2b81e4892094245d6fe2e89fa5e8  kernels/streaming-tb2/stencil.cu
+build_id=4c4cd255668130b0d81fc02605664eb4aea6db83c78dc696c327acffb5e38ce8
+9353958c258d111e1ef3532ef2c4f4fe03de66b237c28a0926af29d3600046bf  build/streaming-tb2/bench_nb2
+device: NVIDIA A100-SXM4-40GB MIG 1g.5gb, 14 SMs, 5.1 GB; target_A100_80GB=NO
+build_id=4c4cd255668130b0d81fc02605664eb4aea6db83c78dc696c327acffb5e38ce8
+seed=2288584477977165473 (OS entropy) KB_MULT=default
+mode=exploratory; primary=synchronized_wall; events=diagnostic; limit=1.705e-12
+small/medium/structured/random checks: 1293 PASS
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+case seed=16268189205321570257 pattern=0
+N=8192 T=240 maxerr=5.551e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+case seed=14823358735644883316 pattern=0
+warmup pair=0 seed=14341675759622362021 order=candidate,reference
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+warmup pair=1 seed=14661845922562251701 order=reference,candidate
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=2 seed=9937045536750170469 order=candidate,reference
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=3 seed=9405998048821754717 order=reference,candidate
+N=8192 T=240 maxerr=5.551e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+measured pair=4 seed=14723350003759948025 order=candidate,reference
+N=8192 T=240 maxerr=4.441e-16 limit=1.705e-12 boundary=exact finite=yes input=unchanged guards=intact -> PASS
+candidate wall_ms: 216.236828 216.253400 216.254311
+candidate event_ms: 216.222885 216.237991 216.238815
+candidate median_wall_ms=216.253400 median_event_ms=216.237991 GCell/s=74.442
+naive_fp64_reference wall_ms: 1582.293119 1582.266288 1582.367889
+naive_fp64_reference event_ms: 1582.283081 1582.249268 1582.355103
+naive_fp64_reference median_wall_ms=1582.293119 median_event_ms=1582.283081 GCell/s=10.174
+speedup_vs_naive_fp64_reference=7.316847 (ratio of wall-time medians)
+OVERALL: PASS
+OFFICIAL_RESULT: NO (exploratory run)
+exit=0
