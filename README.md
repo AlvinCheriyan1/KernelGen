@@ -34,6 +34,13 @@ common/
 |---|---|---|
 | [stencil2d-box9-fp64](problems/stencil2d-box9-fp64/) | [streaming-tb](problems/stencil2d-box9-fp64/kernels/streaming-tb/) | 486.5 ms, 551.7 GCell/s (A100-SXM4-40GB) |
 
+That table is historical: its event-only result predates the hardened evaluator and
+has not been rerun under it. For a new optimization run, use the updated
+[prompt](problems/stencil2d-box9-fp64/PROMPT.md) and
+[rerun instructions](problems/stencil2d-box9-fp64/README.md). New comparisons use fresh,
+validated input pairs and synchronized wall times against the supplied naive fp64
+reference. `--official` requires an actual 80GB A100.
+
 ## Conventions
 
 - **New kernel for an existing problem:** add `problems/<problem>/kernels/<name>/` with the

@@ -22,16 +22,50 @@ void sweep(const double* d_in, double* d_out, int N, int T);
 ./build.sh streaming-tb                     # -> build/streaming-tb/bench
 ./run.sh mig  streaming-tb --n 8192         # MIG slice: checks + timing at N=8192
 ./run.sh a100 streaming-tb                  # full A100: all checks + N=16384, T=1000 timing
+./run.sh a100 streaming-tb --official       # official result; requires actual A100 80GB
 EXTRA="-DKMAX=10" OUT=bench_k10 ./build.sh streaming-tb   # tuning-macro variant
 BIN=bench_k10 ./run.sh mig streaming-tb --n 8192 --no-small
 ```
 
-`harness/bench.cu` runs 462 small and 105 medium grids, then the full workload against the
-naive GPU reference. A run passes when the max abs error is ≤ 1e-10, the boundary is
-bit-identical, `d_in` is unchanged and all values are finite. It then times 2 warm-up and 7
-timed runs and reports the median and GCell/s = (N−2)²·T / s / 1e9.
+`harness/bench.cu` now uses OS-generated seeds, two inputs per fixed small/medium case,
+structured and random-shape cases, and two full-workload inputs. The default suite has
+1,295 standalone checks. For [0,1) inputs, maximum absolute error must be at most
+`min(1e-10, 32 * epsilon_float64 * T)`; boundaries must be bit-identical, input unchanged,
+outputs finite, and allocation guards intact. The tighter tolerance allows fp64
+roundoff and still needs validation of the actual CUDA build on the cluster.
+
+Both implementations get two warmup pairs and seven measured pairs. Every pair uses
+a new random input; both outputs are poisoned before execution and checked afterwards.
+Order alternates. The primary score is synchronized wall time for the complete sweep;
+CUDA event times are diagnostic. Both implementations retain scratch between calls.
+The reported speedup is **only versus the supplied naive fp64 reference**.
+
+`--seed S` replays a run for debugging. Skipping suites labels the result PARTIAL;
+timed outputs are always validated. Any failure suppresses aggregate timings and exits
+nonzero. `--official` rejects replay, skipped checks, nondefault N/T/run count, or a
+device other than a full A100 80GB. A 40GB run remains useful exploratory evidence.
+
+The build rejects diagnostic probes and arbitrary compiler flags. It records source
+and binary SHA-256 hashes, compiler/flags, Git state and a build ID in
+`build/<kernel>/<binary>.build.txt` and `.sha256`. The runner checks those hashes before
+launch and uses `KB_JOBID` for an existing full-A100 allocation when set. Keep the
+allocation idle except for this measurement. Save the unfiltered output and both
+build records with each new result. Rebuild after source changes.
+
+Host-only regression tests (no CUDA needed):
+
+```bash
+python3 tests/test_harness.py
+```
+
+These test the real harness using a CUDA shim and synthetic faulty kernels; they do
+not validate the submitted CUDA implementation. Follow the prompt's Slurm and Compute
+Sanitizer instructions before accepting a new GPU result.
 
 ## Kernels
+
+The numbers below are **historical, from the old evaluator**. They are not results of
+the hardened protocol. Cross-project numbers are context, not controlled speedups.
 
 | Kernel | Approach | Full A100 (N=16384, T=1000) | Notes |
 |---|---|---|---|

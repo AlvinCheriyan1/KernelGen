@@ -1,5 +1,9 @@
 # 9-point fp64 stencil on A100 — notes
 
+> Historical optimization notes. The recorded results use the original evaluator;
+> the hardened paired-input, synchronized-wall-time protocol has not yet been run
+> on the GPU. Preserve these observations separately from new rerun measurements.
+
 Start time: **Wed Nov 25 23:33:22 EST 2026** (from `date` at the start of the work).
 
 Files: `stencil.cu` here (kernel + `sweep`). The shared harness is in `../../harness/`:

@@ -1,5 +1,5 @@
 // reference.cu -- simple, obviously-correct versions of the 9-point fp64 sweep.
-// Used only for checking stencil.cu.
+// Trusted correctness oracle and deliberately naive fp64 timing baseline.
 //
 //   u'[i,j] = 0.5     *  u[i,j]
 //           + 0.09375 * (u[i+1,j-1] + u[i+1,j] + u[i+1,j+1] + u[i,j+1])
@@ -11,6 +11,9 @@
 #include <cstring>
 #include <vector>
 #include "reference.h"
+
+#define REF_CK(x) do { cudaError_t e = (x); if (e != cudaSuccess) { \
+  fprintf(stderr, "reference CUDA error: %s\n", cudaGetErrorString(e)); std::abort(); } } while (0)
 
 // ---------------- CPU reference (one step at a time) ----------------
 void reference_cpu(const double* in, double* out, int N, int T) {
@@ -47,10 +50,14 @@ __global__ void ref_step(const double* __restrict__ u, double* __restrict__ v, i
 
 void reference_gpu(const double* d_in, double* d_out, int N, int T) {
   size_t bytes = sizeof(double) * (size_t)N * N;
-  double* tmp = nullptr;
-  if (cudaMalloc(&tmp, bytes) != cudaSuccess) {
-    fprintf(stderr, "reference_gpu: cannot allocate %zu bytes\n", bytes);
-    abort();
+  // Same warm-allocation policy as the candidate. This is a single-device,
+  // serial evaluator; the caller owns synchronization and both timers.
+  static double* tmp = nullptr;
+  static size_t capacity = 0;
+  if (T > 1 && capacity < bytes) {
+    if (tmp) REF_CK(cudaFree(tmp));
+    REF_CK(cudaMalloc(&tmp, bytes));
+    capacity = bytes;
   }
   dim3 blk(32, 8), grd((N + 31) / 32, (N + 7) / 8);
   // ping-pong so that the final step lands in d_out
@@ -60,6 +67,5 @@ void reference_gpu(const double* d_in, double* d_out, int N, int T) {
     ref_step<<<grd, blk>>>(src, dst, N);
     src = dst;
   }
-  cudaDeviceSynchronize();
-  cudaFree(tmp);
+  REF_CK(cudaGetLastError());
 }

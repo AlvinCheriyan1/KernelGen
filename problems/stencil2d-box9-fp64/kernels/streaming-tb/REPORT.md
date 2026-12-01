@@ -1,5 +1,10 @@
 # Temporal-blocked 9-point fp64 stencil on A100: method and results
 
+> Historical report: these numbers predate the hardened evaluator. Timed outputs
+> were not checked, the timing metric was CUDA events, and cross-project comparisons
+> were not controlled paired measurements. Rerun with the current prompt/harness
+> before treating a speedup as validated. No new GPU result is claimed by this update.
+
 2026-11-26
 
 ## Summary
