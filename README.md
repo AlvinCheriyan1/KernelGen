@@ -30,6 +30,11 @@ common/
 
 ## Problems
 
+For a new implementation from scratch with runtime sizes, radii, and weights, use
+[the general-purpose 2D fp64 stencil task](problems/stencil2d-general-fp64/).
+It includes a standalone export command, a Claude Code prompt, and a separate
+evaluator; its kernel directory is intentionally empty.
+
 | Problem | Best kernel | Full A100 result |
 |---|---|---|
 | [stencil2d-box9-fp64](problems/stencil2d-box9-fp64/) | [streaming-tb](problems/stencil2d-box9-fp64/kernels/streaming-tb/) | 486.5 ms, 551.7 GCell/s (A100-SXM4-40GB) |
